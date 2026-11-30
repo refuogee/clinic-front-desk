@@ -1,0 +1,32 @@
+{
+  "id": "sunrise-clinic",
+  "name": "Sunrise Family Clinic",
+  "address": "12 Main Road, Example Township, Johannesburg",
+  "phone": "+27 11 000 0000",
+  "hours": {
+    "monday-friday": "08:00 - 16:30",
+    "saturday": "08:00 - 12:30",
+    "sunday": "Closed",
+    "public holidays": "Closed"
+  },
+  "emergency": "In an emergency, do not wait for a reply here. Call 10177 for an ambulance, or 112 from a cellphone, or go to your nearest hospital.",
+  "practitioners": [
+    { "id": "dr-mabaso", "name": "Dr Zoe Mabaso", "role": "General practitioner" },
+    { "id": "nurse-khumalo", "name": "Sister Lindiwe Khumalo", "role": "Professional nurse" }
+  ],
+  "services": [
+    { "name": "GP consultation", "with": "dr-mabaso", "price": "R450", "duration_minutes": 30 },
+    { "name": "Antenatal check-up", "with": "nurse-khumalo", "price": "R300", "duration_minutes": 30 },
+    { "name": "Child immunisations", "with": "nurse-khumalo", "price": "Free (government schedule)", "duration_minutes": 30 },
+    { "name": "Blood pressure and diabetes check", "with": "nurse-khumalo", "price": "R200", "duration_minutes": 30 },
+    { "name": "Family planning", "with": "nurse-khumalo", "price": "Free", "duration_minutes": 30 }
+  ],
+  "what_to_bring": [
+    "Your ID book or card",
+    "Your medical aid card, if you have one",
+    "Your clinic card or antenatal card, if you have one",
+    "Any medicine you are currently taking"
+  ],
+  "payment": "Cash, card or medical aid. Medical aid patients pay any shortfall on the day.",
+  "notes": "All details here are fictional, for a portfolio demo."
+}
